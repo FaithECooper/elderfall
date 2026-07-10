@@ -1,0 +1,11 @@
+{
+  "name": "elderfall",
+  "version": "1.0.0",
+  "description": "An original fantasy 4X strategy game — browser-based, procedural, zero dependencies.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/smoke.mjs"
+  },
+  "license": "MIT"
+}
